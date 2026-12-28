@@ -84,7 +84,7 @@ python -m ar_wordsearch --source 0 --words examples/words.txt
 For good results keep the cells larger than about 16 px in the picture for English and 26 px for Arabic, and the paper
 within about 60° of facing the camera. At exit the numbers of the run are saved in `last_run.json`.
 
-## The application: Word Hunter (صائد الكلمات)
+## The application: Word Hunter
 
 ![Six pages of the application: the cover, Solve, Play, Lab, New sheet, and the Lab at night](docs/word_hunter.jpg)
 
