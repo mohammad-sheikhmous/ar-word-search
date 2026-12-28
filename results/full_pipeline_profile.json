@@ -1,0 +1,217 @@
+{
+  "input": "tests.synth.sheet(10, seed=1, words=...) repeated as static frames",
+  "resolution": [
+    1280,
+    720
+  ],
+  "warmup_frames_excluded_per_run": 5,
+  "repeated_runs": 3,
+  "measured_frames_per_run": 120,
+  "measured_frames_total": 360,
+  "cpu_count": 8,
+  "per_run": {
+    "1": {
+      "median_ms": 15.739350001240382,
+      "p95_ms": 25.92462001011881
+    },
+    "2": {
+      "median_ms": 16.979350002657156,
+      "p95_ms": 21.816039999976052
+    },
+    "3": {
+      "median_ms": 14.106899994658306,
+      "p95_ms": 20.410189998074202
+    }
+  },
+  "loop_ms": {
+    "median": 15.583450003759935,
+    "p95": 23.607144994821283,
+    "max": 111.8445000029169,
+    "median_fps": 64.17064255724647
+  },
+  "stage_ms": {
+    "detect": {
+      "median_ms": 0.0,
+      "p95_ms": 0.0,
+      "max_ms": 95.67239999887533,
+      "frames_over_15ms": 12
+    },
+    "flow": {
+      "median_ms": 5.968499997834442,
+      "p95_ms": 8.942845000274247,
+      "max_ms": 14.32310000382131,
+      "frames_over_15ms": 0
+    },
+    "prepare": {
+      "median_ms": 0.8467000006930903,
+      "p95_ms": 1.250314996286761,
+      "max_ms": 1.6948999982560053,
+      "frames_over_15ms": 0
+    },
+    "read": {
+      "median_ms": 0.03795000156969763,
+      "p95_ms": 2.7052849953179248,
+      "max_ms": 3.6554000034811907,
+      "frames_over_15ms": 0
+    },
+    "similarity": {
+      "median_ms": 2.0462499996938277,
+      "p95_ms": 3.1983150005544303,
+      "max_ms": 5.0868000034824945,
+      "frames_over_15ms": 0
+    }
+  },
+  "slowest_frames": [
+    {
+      "run": 2,
+      "frame": 57,
+      "total_ms": 111.8445000029169,
+      "tracker_ms": 106.69929999858141,
+      "overlay_ms": 5.145200004335493,
+      "tracker_stages_ms": {
+        "prepare": 0.7412999984808266,
+        "flow": 8.05190000392031,
+        "similarity": 2.08569999813335,
+        "detect": 95.67239999887533
+      },
+      "state": "TRACK"
+    },
+    {
+      "run": 2,
+      "frame": 27,
+      "total_ms": 103.79930000635795,
+      "tracker_ms": 97.02690000267467,
+      "overlay_ms": 6.772400003683288,
+      "tracker_stages_ms": {
+        "prepare": 1.0966999980155379,
+        "flow": 7.320000004256144,
+        "similarity": 1.846299994213041,
+        "detect": 86.68200000101933
+      },
+      "state": "TRACK"
+    },
+    {
+      "run": 2,
+      "frame": 117,
+      "total_ms": 98.33449999860022,
+      "tracker_ms": 92.62100000341889,
+      "overlay_ms": 5.713499995181337,
+      "tracker_stages_ms": {
+        "prepare": 0.6951999966986477,
+        "flow": 7.635100002516992,
+        "similarity": 2.827600001182873,
+        "detect": 80.94219999475172
+      },
+      "state": "TRACK"
+    },
+    {
+      "run": 1,
+      "frame": 117,
+      "total_ms": 97.69419999793172,
+      "tracker_ms": 91.95799999724841,
+      "overlay_ms": 5.736200000683311,
+      "tracker_stages_ms": {
+        "prepare": 0.7295000032172538,
+        "flow": 6.78689999767812,
+        "similarity": 2.0564000005833805,
+        "detect": 82.30829999956768
+      },
+      "state": "TRACK"
+    },
+    {
+      "run": 3,
+      "frame": 27,
+      "total_ms": 97.36479999992298,
+      "tracker_ms": 92.22429999499582,
+      "overlay_ms": 5.140500004927162,
+      "tracker_stages_ms": {
+        "prepare": 0.7029999978840351,
+        "flow": 7.656599998881575,
+        "similarity": 2.3163000005297363,
+        "detect": 81.21850000316044
+      },
+      "state": "TRACK"
+    },
+    {
+      "run": 1,
+      "frame": 87,
+      "total_ms": 96.21979999792529,
+      "tracker_ms": 89.774000000034,
+      "overlay_ms": 6.445799997891299,
+      "tracker_stages_ms": {
+        "prepare": 0.9759999957168475,
+        "flow": 5.685200005245861,
+        "similarity": 2.140199998393655,
+        "detect": 80.84409999719355
+      },
+      "state": "TRACK"
+    },
+    {
+      "run": 2,
+      "frame": 87,
+      "total_ms": 95.28059999865945,
+      "tracker_ms": 88.24869999807561,
+      "overlay_ms": 7.031900000583846,
+      "tracker_stages_ms": {
+        "prepare": 0.6590999983018264,
+        "flow": 5.44419999641832,
+        "similarity": 2.4772000033408403,
+        "detect": 79.5016999982181
+      },
+      "state": "TRACK"
+    },
+    {
+      "run": 1,
+      "frame": 27,
+      "total_ms": 93.55249999498483,
+      "tracker_ms": 87.68199999758508,
+      "overlay_ms": 5.870499997399747,
+      "tracker_stages_ms": {
+        "prepare": 1.1224999980186112,
+        "flow": 5.766900001617614,
+        "similarity": 1.9749999992200173,
+        "detect": 78.66400000057183
+      },
+      "state": "TRACK"
+    },
+    {
+      "run": 3,
+      "frame": 57,
+      "total_ms": 91.9895999977598,
+      "tracker_ms": 85.25419999932637,
+      "overlay_ms": 6.735399998433422,
+      "tracker_stages_ms": {
+        "prepare": 0.7475000020349398,
+        "flow": 5.033599998569116,
+        "similarity": 1.85090000013588,
+        "detect": 77.49070000136271
+      },
+      "state": "TRACK"
+    },
+    {
+      "run": 1,
+      "frame": 57,
+      "total_ms": 86.52169999550097,
+      "tracker_ms": 81.81450000120094,
+      "overlay_ms": 4.7071999943000264,
+      "tracker_stages_ms": {
+        "prepare": 0.9571999980835244,
+        "flow": 5.8066999990842305,
+        "similarity": 2.0797000033780932,
+        "detect": 72.84300000173971
+      },
+      "state": "TRACK"
+    }
+  ],
+  "states": {
+    "READ": 41,
+    "TRACK": 319
+  },
+  "found_words": [
+    "CAMERA",
+    "CORNER",
+    "FILTER",
+    "KERNEL",
+    "PIXEL"
+  ]
+}

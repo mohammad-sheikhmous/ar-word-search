@@ -1,0 +1,338 @@
+[
+ {
+  "photo": "1.jpg",
+  "plain": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "clahe": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "background": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "tracker": {
+   "state": "TRACK",
+   "letters": 100,
+   "words": 8,
+   "bent": false
+  }
+ },
+ {
+  "photo": "2.jpg",
+  "plain": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "clahe": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "background": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "tracker": {
+   "state": "TRACK",
+   "letters": 100,
+   "words": 8,
+   "bent": true
+  }
+ },
+ {
+  "photo": "3.jpg",
+  "plain": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "clahe": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "background": {
+   "grid": "10x10",
+   "letters": 99,
+   "words": 7
+  },
+  "tracker": {
+   "state": "TRACK",
+   "letters": 100,
+   "words": 8,
+   "bent": true
+  }
+ },
+ {
+  "photo": "4.jpg",
+  "plain": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "clahe": {
+   "grid": "10x10",
+   "letters": 99,
+   "words": 8
+  },
+  "background": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "tracker": {
+   "state": "TRACK",
+   "letters": 100,
+   "words": 8,
+   "bent": true
+  }
+ },
+ {
+  "photo": "5.jpg",
+  "plain": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "clahe": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "background": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "tracker": {
+   "state": "TRACK",
+   "letters": 100,
+   "words": 8,
+   "bent": true
+  }
+ },
+ {
+  "photo": "6.jpg",
+  "plain": {
+   "grid": null,
+   "letters": 0,
+   "words": 0
+  },
+  "clahe": {
+   "grid": null,
+   "letters": 0,
+   "words": 0
+  },
+  "background": {
+   "grid": null,
+   "letters": 0,
+   "words": 0
+  },
+  "tracker": {
+   "state": "TRACK",
+   "letters": 97,
+   "words": 6,
+   "bent": true
+  }
+ },
+ {
+  "photo": "7.jpg",
+  "plain": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "clahe": {
+   "grid": "10x10",
+   "letters": 99,
+   "words": 7
+  },
+  "background": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "tracker": {
+   "state": "TRACK",
+   "letters": 100,
+   "words": 8,
+   "bent": false
+  }
+ },
+ {
+  "photo": "8.jpg",
+  "plain": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "clahe": {
+   "grid": "10x10",
+   "letters": 99,
+   "words": 7
+  },
+  "background": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "tracker": {
+   "state": "TRACK",
+   "letters": 100,
+   "words": 8,
+   "bent": false
+  }
+ },
+ {
+  "photo": "9.jpg",
+  "plain": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "clahe": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "background": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "tracker": {
+   "state": "TRACK",
+   "letters": 100,
+   "words": 8,
+   "bent": false
+  }
+ },
+ {
+  "photo": "10.jpg",
+  "plain": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "clahe": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "background": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "tracker": {
+   "state": "TRACK",
+   "letters": 100,
+   "words": 8,
+   "bent": false
+  }
+ },
+ {
+  "photo": "11.jpg",
+  "plain": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "clahe": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "background": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "tracker": {
+   "state": "TRACK",
+   "letters": 100,
+   "words": 8,
+   "bent": false
+  }
+ },
+ {
+  "photo": "12.jpg",
+  "plain": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "clahe": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "background": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "tracker": {
+   "state": "TRACK",
+   "letters": 100,
+   "words": 8,
+   "bent": true
+  }
+ },
+ {
+  "photo": "13.jpg",
+  "plain": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "clahe": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "background": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "tracker": {
+   "state": "TRACK",
+   "letters": 100,
+   "words": 8,
+   "bent": true
+  }
+ },
+ {
+  "photo": "14.jpg",
+  "plain": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "clahe": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "background": {
+   "grid": "10x10",
+   "letters": 100,
+   "words": 8
+  },
+  "tracker": {
+   "state": "TRACK",
+   "letters": 100,
+   "words": 8,
+   "bent": true
+  }
+ }
+]

@@ -1,0 +1,73 @@
+sheet,noise,filter,psnr_db,ms,grid_found,read_accuracy
+synthetic 12x12,clean,none,,0.0,True,1.0
+synthetic 12x12,clean,gaussian,27.25,0.48,True,0.9931
+synthetic 12x12,clean,median,25.28,5.91,True,0.9236
+synthetic 12x12,clean,bilateral,38.37,6.1,True,0.9931
+synthetic 12x12,gaussian noise 20,none,22.64,0.0,True,1.0
+synthetic 12x12,gaussian noise 20,gaussian,26.02,0.45,True,1.0
+synthetic 12x12,gaussian noise 20,median,24.85,2.1,True,0.9375
+synthetic 12x12,gaussian noise 20,bilateral,32.26,4.79,True,1.0
+synthetic 12x12,salt and pepper 4%,none,18.99,0.0,True,0.9583
+synthetic 12x12,salt and pepper 4%,gaussian,25.17,0.28,True,0.9792
+synthetic 12x12,salt and pepper 4%,median,25.08,1.53,True,0.9444
+synthetic 12x12,salt and pepper 4%,bilateral,20.68,4.29,True,0.9583
+synthetic 12x12,motion blur 9px 0deg,none,22.4,0.0,True,0.7986
+synthetic 12x12,motion blur 9px 0deg,gaussian,22.11,0.32,True,0.75
+synthetic 12x12,motion blur 9px 0deg,median,22.11,1.91,True,0.7083
+synthetic 12x12,motion blur 9px 0deg,bilateral,22.45,4.97,True,0.7431
+synthetic 12x12,motion blur 9px 45deg,none,22.29,0.11,True,0.6597
+synthetic 12x12,motion blur 9px 45deg,gaussian,22.09,0.42,True,0.6875
+synthetic 12x12,motion blur 9px 45deg,median,22.09,2.57,True,0.6458
+synthetic 12x12,motion blur 9px 45deg,bilateral,22.15,4.66,True,0.6181
+synthetic 12x12,motion blur 9px 90deg,none,23.6,0.11,True,0.5694
+synthetic 12x12,motion blur 9px 90deg,gaussian,22.9,0.27,True,0.6181
+synthetic 12x12,motion blur 9px 90deg,median,22.85,1.82,True,0.6944
+synthetic 12x12,motion blur 9px 90deg,bilateral,23.53,4.79,True,0.5347
+example_1.png,clean,none,,0.0,True,1.0
+example_1.png,clean,gaussian,25.27,0.25,True,1.0
+example_1.png,clean,median,24.19,1.79,True,1.0
+example_1.png,clean,bilateral,38.76,5.5,True,1.0
+example_1.png,gaussian noise 20,none,24.78,0.16,True,1.0
+example_1.png,gaussian noise 20,gaussian,23.94,0.29,True,1.0
+example_1.png,gaussian noise 20,median,24.38,2.0,True,1.0
+example_1.png,gaussian noise 20,bilateral,30.5,4.65,True,1.0
+example_1.png,salt and pepper 4%,none,17.18,0.17,True,1.0
+example_1.png,salt and pepper 4%,gaussian,23.05,0.4,True,1.0
+example_1.png,salt and pepper 4%,median,24.26,1.92,True,1.0
+example_1.png,salt and pepper 4%,bilateral,17.19,4.35,True,1.0
+example_1.png,motion blur 9px 0deg,none,20.98,0.13,True,1.0
+example_1.png,motion blur 9px 0deg,gaussian,20.37,0.35,True,1.0
+example_1.png,motion blur 9px 0deg,median,20.49,1.8,True,1.0
+example_1.png,motion blur 9px 0deg,bilateral,20.89,4.32,True,1.0
+example_1.png,motion blur 9px 45deg,none,20.48,0.17,True,1.0
+example_1.png,motion blur 9px 45deg,gaussian,20.18,0.26,True,1.0
+example_1.png,motion blur 9px 45deg,median,20.2,1.9,True,1.0
+example_1.png,motion blur 9px 45deg,bilateral,20.25,4.77,True,1.0
+example_1.png,motion blur 9px 90deg,none,21.45,0.13,True,1.0
+example_1.png,motion blur 9px 90deg,gaussian,20.76,0.25,True,1.0
+example_1.png,motion blur 9px 90deg,median,20.86,1.65,True,1.0
+example_1.png,motion blur 9px 90deg,bilateral,21.39,4.75,True,1.0
+example_2.jpg,clean,none,,0.0,True,1.0
+example_2.jpg,clean,gaussian,30.97,0.34,True,1.0
+example_2.jpg,clean,median,28.35,1.83,True,0.9931
+example_2.jpg,clean,bilateral,34.37,5.08,True,1.0
+example_2.jpg,gaussian noise 20,none,22.22,0.15,True,1.0
+example_2.jpg,gaussian noise 20,gaussian,28.93,0.41,True,1.0
+example_2.jpg,gaussian noise 20,median,27.23,2.45,True,0.9861
+example_2.jpg,gaussian noise 20,bilateral,30.94,4.97,True,1.0
+example_2.jpg,salt and pepper 4%,none,19.37,0.17,True,0.9514
+example_2.jpg,salt and pepper 4%,gaussian,27.4,0.42,True,0.9861
+example_2.jpg,salt and pepper 4%,median,28.18,1.98,True,0.9861
+example_2.jpg,salt and pepper 4%,bilateral,21.26,5.07,True,0.9306
+example_2.jpg,motion blur 9px 0deg,none,24.91,0.0,True,0.8681
+example_2.jpg,motion blur 9px 0deg,gaussian,24.52,0.33,True,0.8542
+example_2.jpg,motion blur 9px 0deg,median,24.26,2.08,True,0.7778
+example_2.jpg,motion blur 9px 0deg,bilateral,24.55,4.96,True,0.8194
+example_2.jpg,motion blur 9px 45deg,none,24.89,0.1,True,0.9306
+example_2.jpg,motion blur 9px 45deg,gaussian,24.56,0.44,True,0.8681
+example_2.jpg,motion blur 9px 45deg,median,24.51,1.8,True,0.8611
+example_2.jpg,motion blur 9px 45deg,bilateral,24.48,4.74,True,0.8542
+example_2.jpg,motion blur 9px 90deg,none,25.58,0.09,True,0.7014
+example_2.jpg,motion blur 9px 90deg,gaussian,25.11,0.33,True,0.7708
+example_2.jpg,motion blur 9px 90deg,median,24.92,1.94,True,0.8889
+example_2.jpg,motion blur 9px 90deg,bilateral,25.31,4.84,True,0.75

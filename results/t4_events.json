@@ -1,0 +1,4238 @@
+{
+ "summary": {
+  "frames_to_track_first_time": 3,
+  "words_found_A": [
+   "CAMERA",
+   "KERNEL",
+   "PIXEL"
+  ],
+  "paper_removed_state": "LOST",
+  "answers_kept_while_lost": true,
+  "frames_to_recover_same_paper": 2,
+  "answers_kept_after_recovery": true,
+  "hand_states": [
+   "TRACK"
+  ],
+  "hand_frames_in_track_percent": 100.0,
+  "state_after_long_absence": "SEARCH",
+  "frames_to_track_after_reset": 3,
+  "frames_until_A_answers_dropped_after_swap": 6,
+  "frames_until_B_words_found": 7,
+  "words_found_B": [
+   "CORNER",
+   "FILTER",
+   "ROBOT"
+  ],
+  "frames_showing_A_words_on_paper_B": 6,
+  "detection_percent": 13.1,
+  "frames": 390
+ },
+ "log": [
+  {
+   "frame": 0,
+   "part": "A",
+   "i": 0,
+   "state": "LOCK",
+   "found": []
+  },
+  {
+   "frame": 1,
+   "part": "A",
+   "i": 1,
+   "state": "LOCK",
+   "found": []
+  },
+  {
+   "frame": 2,
+   "part": "A",
+   "i": 2,
+   "state": "READ",
+   "found": []
+  },
+  {
+   "frame": 3,
+   "part": "A",
+   "i": 3,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 4,
+   "part": "A",
+   "i": 4,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 5,
+   "part": "A",
+   "i": 5,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 6,
+   "part": "A",
+   "i": 6,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 7,
+   "part": "A",
+   "i": 7,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 8,
+   "part": "A",
+   "i": 8,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 9,
+   "part": "A",
+   "i": 9,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 10,
+   "part": "A",
+   "i": 10,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 11,
+   "part": "A",
+   "i": 11,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 12,
+   "part": "A",
+   "i": 12,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 13,
+   "part": "A",
+   "i": 13,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 14,
+   "part": "A",
+   "i": 14,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 15,
+   "part": "A",
+   "i": 15,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 16,
+   "part": "A",
+   "i": 16,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 17,
+   "part": "A",
+   "i": 17,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 18,
+   "part": "A",
+   "i": 18,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 19,
+   "part": "A",
+   "i": 19,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 20,
+   "part": "A",
+   "i": 20,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 21,
+   "part": "A",
+   "i": 21,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 22,
+   "part": "A",
+   "i": 22,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 23,
+   "part": "A",
+   "i": 23,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 24,
+   "part": "A",
+   "i": 24,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 25,
+   "part": "A",
+   "i": 25,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 26,
+   "part": "A",
+   "i": 26,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 27,
+   "part": "A",
+   "i": 27,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 28,
+   "part": "A",
+   "i": 28,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 29,
+   "part": "A",
+   "i": 29,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 30,
+   "part": "A",
+   "i": 30,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 31,
+   "part": "A",
+   "i": 31,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 32,
+   "part": "A",
+   "i": 32,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 33,
+   "part": "A",
+   "i": 33,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 34,
+   "part": "A",
+   "i": 34,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 35,
+   "part": "A",
+   "i": 35,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 36,
+   "part": "A",
+   "i": 36,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 37,
+   "part": "A",
+   "i": 37,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 38,
+   "part": "A",
+   "i": 38,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 39,
+   "part": "A",
+   "i": 39,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 40,
+   "part": "A",
+   "i": 40,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 41,
+   "part": "A",
+   "i": 41,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 42,
+   "part": "A",
+   "i": 42,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 43,
+   "part": "A",
+   "i": 43,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 44,
+   "part": "A",
+   "i": 44,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 45,
+   "part": "A",
+   "i": 45,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 46,
+   "part": "A",
+   "i": 46,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 47,
+   "part": "A",
+   "i": 47,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 48,
+   "part": "A",
+   "i": 48,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 49,
+   "part": "A",
+   "i": 49,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 50,
+   "part": "A",
+   "i": 50,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 51,
+   "part": "A",
+   "i": 51,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 52,
+   "part": "A",
+   "i": 52,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 53,
+   "part": "A",
+   "i": 53,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 54,
+   "part": "A",
+   "i": 54,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 55,
+   "part": "A",
+   "i": 55,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 56,
+   "part": "A",
+   "i": 56,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 57,
+   "part": "A",
+   "i": 57,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 58,
+   "part": "A",
+   "i": 58,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 59,
+   "part": "A",
+   "i": 59,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 60,
+   "part": "out",
+   "i": 0,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 61,
+   "part": "out",
+   "i": 1,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 62,
+   "part": "out",
+   "i": 2,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 63,
+   "part": "out",
+   "i": 3,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 64,
+   "part": "out",
+   "i": 4,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 65,
+   "part": "out",
+   "i": 5,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 66,
+   "part": "out",
+   "i": 6,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 67,
+   "part": "out",
+   "i": 7,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 68,
+   "part": "out",
+   "i": 8,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 69,
+   "part": "out",
+   "i": 9,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 70,
+   "part": "out",
+   "i": 10,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 71,
+   "part": "out",
+   "i": 11,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 72,
+   "part": "out",
+   "i": 12,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 73,
+   "part": "out",
+   "i": 13,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 74,
+   "part": "out",
+   "i": 14,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 75,
+   "part": "out",
+   "i": 15,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 76,
+   "part": "out",
+   "i": 16,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 77,
+   "part": "out",
+   "i": 17,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 78,
+   "part": "out",
+   "i": 18,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 79,
+   "part": "out",
+   "i": 19,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 80,
+   "part": "back",
+   "i": 0,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 81,
+   "part": "back",
+   "i": 1,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 82,
+   "part": "back",
+   "i": 2,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 83,
+   "part": "back",
+   "i": 3,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 84,
+   "part": "back",
+   "i": 4,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 85,
+   "part": "back",
+   "i": 5,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 86,
+   "part": "back",
+   "i": 6,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 87,
+   "part": "back",
+   "i": 7,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 88,
+   "part": "back",
+   "i": 8,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 89,
+   "part": "back",
+   "i": 9,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 90,
+   "part": "back",
+   "i": 10,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 91,
+   "part": "back",
+   "i": 11,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 92,
+   "part": "back",
+   "i": 12,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 93,
+   "part": "back",
+   "i": 13,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 94,
+   "part": "back",
+   "i": 14,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 95,
+   "part": "back",
+   "i": 15,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 96,
+   "part": "back",
+   "i": 16,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 97,
+   "part": "back",
+   "i": 17,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 98,
+   "part": "back",
+   "i": 18,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 99,
+   "part": "back",
+   "i": 19,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 100,
+   "part": "back",
+   "i": 20,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 101,
+   "part": "back",
+   "i": 21,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 102,
+   "part": "back",
+   "i": 22,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 103,
+   "part": "back",
+   "i": 23,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 104,
+   "part": "back",
+   "i": 24,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 105,
+   "part": "back",
+   "i": 25,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 106,
+   "part": "back",
+   "i": 26,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 107,
+   "part": "back",
+   "i": 27,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 108,
+   "part": "back",
+   "i": 28,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 109,
+   "part": "back",
+   "i": 29,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 110,
+   "part": "back",
+   "i": 30,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 111,
+   "part": "back",
+   "i": 31,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 112,
+   "part": "back",
+   "i": 32,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 113,
+   "part": "back",
+   "i": 33,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 114,
+   "part": "back",
+   "i": 34,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 115,
+   "part": "back",
+   "i": 35,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 116,
+   "part": "back",
+   "i": 36,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 117,
+   "part": "back",
+   "i": 37,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 118,
+   "part": "back",
+   "i": 38,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 119,
+   "part": "back",
+   "i": 39,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 120,
+   "part": "hand",
+   "i": 0,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 121,
+   "part": "hand",
+   "i": 1,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 122,
+   "part": "hand",
+   "i": 2,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 123,
+   "part": "hand",
+   "i": 3,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 124,
+   "part": "hand",
+   "i": 4,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 125,
+   "part": "hand",
+   "i": 5,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 126,
+   "part": "hand",
+   "i": 6,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 127,
+   "part": "hand",
+   "i": 7,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 128,
+   "part": "hand",
+   "i": 8,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 129,
+   "part": "hand",
+   "i": 9,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 130,
+   "part": "hand",
+   "i": 10,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 131,
+   "part": "hand",
+   "i": 11,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 132,
+   "part": "hand",
+   "i": 12,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 133,
+   "part": "hand",
+   "i": 13,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 134,
+   "part": "hand",
+   "i": 14,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 135,
+   "part": "hand",
+   "i": 15,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 136,
+   "part": "hand",
+   "i": 16,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 137,
+   "part": "hand",
+   "i": 17,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 138,
+   "part": "hand",
+   "i": 18,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 139,
+   "part": "hand",
+   "i": 19,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 140,
+   "part": "hand",
+   "i": 20,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 141,
+   "part": "hand",
+   "i": 21,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 142,
+   "part": "hand",
+   "i": 22,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 143,
+   "part": "hand",
+   "i": 23,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 144,
+   "part": "hand",
+   "i": 24,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 145,
+   "part": "hand",
+   "i": 25,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 146,
+   "part": "hand",
+   "i": 26,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 147,
+   "part": "hand",
+   "i": 27,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 148,
+   "part": "hand",
+   "i": 28,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 149,
+   "part": "hand",
+   "i": 29,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 150,
+   "part": "hand",
+   "i": 30,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 151,
+   "part": "hand",
+   "i": 31,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 152,
+   "part": "hand",
+   "i": 32,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 153,
+   "part": "hand",
+   "i": 33,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 154,
+   "part": "hand",
+   "i": 34,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 155,
+   "part": "hand",
+   "i": 35,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 156,
+   "part": "hand",
+   "i": 36,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 157,
+   "part": "hand",
+   "i": 37,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 158,
+   "part": "hand",
+   "i": 38,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 159,
+   "part": "hand",
+   "i": 39,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 160,
+   "part": "hand",
+   "i": 40,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 161,
+   "part": "hand",
+   "i": 41,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 162,
+   "part": "hand",
+   "i": 42,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 163,
+   "part": "hand",
+   "i": 43,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 164,
+   "part": "hand",
+   "i": 44,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 165,
+   "part": "hand",
+   "i": 45,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 166,
+   "part": "hand",
+   "i": 46,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 167,
+   "part": "hand",
+   "i": 47,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 168,
+   "part": "hand",
+   "i": 48,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 169,
+   "part": "hand",
+   "i": 49,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 170,
+   "part": "hand",
+   "i": 50,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 171,
+   "part": "hand",
+   "i": 51,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 172,
+   "part": "hand",
+   "i": 52,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 173,
+   "part": "hand",
+   "i": 53,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 174,
+   "part": "hand",
+   "i": 54,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 175,
+   "part": "hand",
+   "i": 55,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 176,
+   "part": "hand",
+   "i": 56,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 177,
+   "part": "hand",
+   "i": 57,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 178,
+   "part": "hand",
+   "i": 58,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 179,
+   "part": "hand",
+   "i": 59,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 180,
+   "part": "away",
+   "i": 0,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 181,
+   "part": "away",
+   "i": 1,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 182,
+   "part": "away",
+   "i": 2,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 183,
+   "part": "away",
+   "i": 3,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 184,
+   "part": "away",
+   "i": 4,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 185,
+   "part": "away",
+   "i": 5,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 186,
+   "part": "away",
+   "i": 6,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 187,
+   "part": "away",
+   "i": 7,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 188,
+   "part": "away",
+   "i": 8,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 189,
+   "part": "away",
+   "i": 9,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 190,
+   "part": "away",
+   "i": 10,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 191,
+   "part": "away",
+   "i": 11,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 192,
+   "part": "away",
+   "i": 12,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 193,
+   "part": "away",
+   "i": 13,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 194,
+   "part": "away",
+   "i": 14,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 195,
+   "part": "away",
+   "i": 15,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 196,
+   "part": "away",
+   "i": 16,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 197,
+   "part": "away",
+   "i": 17,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 198,
+   "part": "away",
+   "i": 18,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 199,
+   "part": "away",
+   "i": 19,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 200,
+   "part": "away",
+   "i": 20,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 201,
+   "part": "away",
+   "i": 21,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 202,
+   "part": "away",
+   "i": 22,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 203,
+   "part": "away",
+   "i": 23,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 204,
+   "part": "away",
+   "i": 24,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 205,
+   "part": "away",
+   "i": 25,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 206,
+   "part": "away",
+   "i": 26,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 207,
+   "part": "away",
+   "i": 27,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 208,
+   "part": "away",
+   "i": 28,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 209,
+   "part": "away",
+   "i": 29,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 210,
+   "part": "away",
+   "i": 30,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 211,
+   "part": "away",
+   "i": 31,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 212,
+   "part": "away",
+   "i": 32,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 213,
+   "part": "away",
+   "i": 33,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 214,
+   "part": "away",
+   "i": 34,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 215,
+   "part": "away",
+   "i": 35,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 216,
+   "part": "away",
+   "i": 36,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 217,
+   "part": "away",
+   "i": 37,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 218,
+   "part": "away",
+   "i": 38,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 219,
+   "part": "away",
+   "i": 39,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 220,
+   "part": "away",
+   "i": 40,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 221,
+   "part": "away",
+   "i": 41,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 222,
+   "part": "away",
+   "i": 42,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 223,
+   "part": "away",
+   "i": 43,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 224,
+   "part": "away",
+   "i": 44,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 225,
+   "part": "away",
+   "i": 45,
+   "state": "LOST",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 226,
+   "part": "away",
+   "i": 46,
+   "state": "SEARCH",
+   "found": []
+  },
+  {
+   "frame": 227,
+   "part": "away",
+   "i": 47,
+   "state": "SEARCH",
+   "found": []
+  },
+  {
+   "frame": 228,
+   "part": "away",
+   "i": 48,
+   "state": "SEARCH",
+   "found": []
+  },
+  {
+   "frame": 229,
+   "part": "away",
+   "i": 49,
+   "state": "SEARCH",
+   "found": []
+  },
+  {
+   "frame": 230,
+   "part": "away",
+   "i": 50,
+   "state": "SEARCH",
+   "found": []
+  },
+  {
+   "frame": 231,
+   "part": "away",
+   "i": 51,
+   "state": "SEARCH",
+   "found": []
+  },
+  {
+   "frame": 232,
+   "part": "away",
+   "i": 52,
+   "state": "SEARCH",
+   "found": []
+  },
+  {
+   "frame": 233,
+   "part": "away",
+   "i": 53,
+   "state": "SEARCH",
+   "found": []
+  },
+  {
+   "frame": 234,
+   "part": "away",
+   "i": 54,
+   "state": "SEARCH",
+   "found": []
+  },
+  {
+   "frame": 235,
+   "part": "away",
+   "i": 55,
+   "state": "SEARCH",
+   "found": []
+  },
+  {
+   "frame": 236,
+   "part": "away",
+   "i": 56,
+   "state": "SEARCH",
+   "found": []
+  },
+  {
+   "frame": 237,
+   "part": "away",
+   "i": 57,
+   "state": "SEARCH",
+   "found": []
+  },
+  {
+   "frame": 238,
+   "part": "away",
+   "i": 58,
+   "state": "SEARCH",
+   "found": []
+  },
+  {
+   "frame": 239,
+   "part": "away",
+   "i": 59,
+   "state": "SEARCH",
+   "found": []
+  },
+  {
+   "frame": 240,
+   "part": "A2",
+   "i": 0,
+   "state": "LOCK",
+   "found": []
+  },
+  {
+   "frame": 241,
+   "part": "A2",
+   "i": 1,
+   "state": "LOCK",
+   "found": []
+  },
+  {
+   "frame": 242,
+   "part": "A2",
+   "i": 2,
+   "state": "READ",
+   "found": []
+  },
+  {
+   "frame": 243,
+   "part": "A2",
+   "i": 3,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 244,
+   "part": "A2",
+   "i": 4,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 245,
+   "part": "A2",
+   "i": 5,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 246,
+   "part": "A2",
+   "i": 6,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 247,
+   "part": "A2",
+   "i": 7,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 248,
+   "part": "A2",
+   "i": 8,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 249,
+   "part": "A2",
+   "i": 9,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 250,
+   "part": "A2",
+   "i": 10,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 251,
+   "part": "A2",
+   "i": 11,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 252,
+   "part": "A2",
+   "i": 12,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 253,
+   "part": "A2",
+   "i": 13,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 254,
+   "part": "A2",
+   "i": 14,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 255,
+   "part": "A2",
+   "i": 15,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 256,
+   "part": "A2",
+   "i": 16,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 257,
+   "part": "A2",
+   "i": 17,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 258,
+   "part": "A2",
+   "i": 18,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 259,
+   "part": "A2",
+   "i": 19,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 260,
+   "part": "A2",
+   "i": 20,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 261,
+   "part": "A2",
+   "i": 21,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 262,
+   "part": "A2",
+   "i": 22,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 263,
+   "part": "A2",
+   "i": 23,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 264,
+   "part": "A2",
+   "i": 24,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 265,
+   "part": "A2",
+   "i": 25,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 266,
+   "part": "A2",
+   "i": 26,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 267,
+   "part": "A2",
+   "i": 27,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 268,
+   "part": "A2",
+   "i": 28,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 269,
+   "part": "A2",
+   "i": 29,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 270,
+   "part": "A2",
+   "i": 30,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 271,
+   "part": "A2",
+   "i": 31,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 272,
+   "part": "A2",
+   "i": 32,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 273,
+   "part": "A2",
+   "i": 33,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 274,
+   "part": "A2",
+   "i": 34,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 275,
+   "part": "A2",
+   "i": 35,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 276,
+   "part": "A2",
+   "i": 36,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 277,
+   "part": "A2",
+   "i": 37,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 278,
+   "part": "A2",
+   "i": 38,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 279,
+   "part": "A2",
+   "i": 39,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 280,
+   "part": "A2",
+   "i": 40,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 281,
+   "part": "A2",
+   "i": 41,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 282,
+   "part": "A2",
+   "i": 42,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 283,
+   "part": "A2",
+   "i": 43,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 284,
+   "part": "A2",
+   "i": 44,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 285,
+   "part": "A2",
+   "i": 45,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 286,
+   "part": "A2",
+   "i": 46,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 287,
+   "part": "A2",
+   "i": 47,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 288,
+   "part": "A2",
+   "i": 48,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 289,
+   "part": "A2",
+   "i": 49,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 290,
+   "part": "A2",
+   "i": 50,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 291,
+   "part": "A2",
+   "i": 51,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 292,
+   "part": "A2",
+   "i": 52,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 293,
+   "part": "A2",
+   "i": 53,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 294,
+   "part": "A2",
+   "i": 54,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 295,
+   "part": "A2",
+   "i": 55,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 296,
+   "part": "A2",
+   "i": 56,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 297,
+   "part": "A2",
+   "i": 57,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 298,
+   "part": "A2",
+   "i": 58,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 299,
+   "part": "A2",
+   "i": 59,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 300,
+   "part": "swap",
+   "i": 0,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 301,
+   "part": "swap",
+   "i": 1,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 302,
+   "part": "swap",
+   "i": 2,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 303,
+   "part": "swap",
+   "i": 3,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 304,
+   "part": "swap",
+   "i": 4,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 305,
+   "part": "swap",
+   "i": 5,
+   "state": "TRACK",
+   "found": [
+    "CAMERA",
+    "KERNEL",
+    "PIXEL"
+   ]
+  },
+  {
+   "frame": 306,
+   "part": "swap",
+   "i": 6,
+   "state": "READ",
+   "found": []
+  },
+  {
+   "frame": 307,
+   "part": "swap",
+   "i": 7,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 308,
+   "part": "swap",
+   "i": 8,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 309,
+   "part": "swap",
+   "i": 9,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 310,
+   "part": "swap",
+   "i": 10,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 311,
+   "part": "swap",
+   "i": 11,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 312,
+   "part": "swap",
+   "i": 12,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 313,
+   "part": "swap",
+   "i": 13,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 314,
+   "part": "swap",
+   "i": 14,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 315,
+   "part": "swap",
+   "i": 15,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 316,
+   "part": "swap",
+   "i": 16,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 317,
+   "part": "swap",
+   "i": 17,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 318,
+   "part": "swap",
+   "i": 18,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 319,
+   "part": "swap",
+   "i": 19,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 320,
+   "part": "swap",
+   "i": 20,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 321,
+   "part": "swap",
+   "i": 21,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 322,
+   "part": "swap",
+   "i": 22,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 323,
+   "part": "swap",
+   "i": 23,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 324,
+   "part": "swap",
+   "i": 24,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 325,
+   "part": "swap",
+   "i": 25,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 326,
+   "part": "swap",
+   "i": 26,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 327,
+   "part": "swap",
+   "i": 27,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 328,
+   "part": "swap",
+   "i": 28,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 329,
+   "part": "swap",
+   "i": 29,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 330,
+   "part": "swap",
+   "i": 30,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 331,
+   "part": "swap",
+   "i": 31,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 332,
+   "part": "swap",
+   "i": 32,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 333,
+   "part": "swap",
+   "i": 33,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 334,
+   "part": "swap",
+   "i": 34,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 335,
+   "part": "swap",
+   "i": 35,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 336,
+   "part": "swap",
+   "i": 36,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 337,
+   "part": "swap",
+   "i": 37,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 338,
+   "part": "swap",
+   "i": 38,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 339,
+   "part": "swap",
+   "i": 39,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 340,
+   "part": "swap",
+   "i": 40,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 341,
+   "part": "swap",
+   "i": 41,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 342,
+   "part": "swap",
+   "i": 42,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 343,
+   "part": "swap",
+   "i": 43,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 344,
+   "part": "swap",
+   "i": 44,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 345,
+   "part": "swap",
+   "i": 45,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 346,
+   "part": "swap",
+   "i": 46,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 347,
+   "part": "swap",
+   "i": 47,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 348,
+   "part": "swap",
+   "i": 48,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 349,
+   "part": "swap",
+   "i": 49,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 350,
+   "part": "swap",
+   "i": 50,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 351,
+   "part": "swap",
+   "i": 51,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 352,
+   "part": "swap",
+   "i": 52,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 353,
+   "part": "swap",
+   "i": 53,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 354,
+   "part": "swap",
+   "i": 54,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 355,
+   "part": "swap",
+   "i": 55,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 356,
+   "part": "swap",
+   "i": 56,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 357,
+   "part": "swap",
+   "i": 57,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 358,
+   "part": "swap",
+   "i": 58,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 359,
+   "part": "swap",
+   "i": 59,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 360,
+   "part": "swap",
+   "i": 60,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 361,
+   "part": "swap",
+   "i": 61,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 362,
+   "part": "swap",
+   "i": 62,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 363,
+   "part": "swap",
+   "i": 63,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 364,
+   "part": "swap",
+   "i": 64,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 365,
+   "part": "swap",
+   "i": 65,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 366,
+   "part": "swap",
+   "i": 66,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 367,
+   "part": "swap",
+   "i": 67,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 368,
+   "part": "swap",
+   "i": 68,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 369,
+   "part": "swap",
+   "i": 69,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 370,
+   "part": "swap",
+   "i": 70,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 371,
+   "part": "swap",
+   "i": 71,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 372,
+   "part": "swap",
+   "i": 72,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 373,
+   "part": "swap",
+   "i": 73,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 374,
+   "part": "swap",
+   "i": 74,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 375,
+   "part": "swap",
+   "i": 75,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 376,
+   "part": "swap",
+   "i": 76,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 377,
+   "part": "swap",
+   "i": 77,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 378,
+   "part": "swap",
+   "i": 78,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 379,
+   "part": "swap",
+   "i": 79,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 380,
+   "part": "swap",
+   "i": 80,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 381,
+   "part": "swap",
+   "i": 81,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 382,
+   "part": "swap",
+   "i": 82,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 383,
+   "part": "swap",
+   "i": 83,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 384,
+   "part": "swap",
+   "i": 84,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 385,
+   "part": "swap",
+   "i": 85,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 386,
+   "part": "swap",
+   "i": 86,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 387,
+   "part": "swap",
+   "i": 87,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 388,
+   "part": "swap",
+   "i": 88,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  },
+  {
+   "frame": 389,
+   "part": "swap",
+   "i": 89,
+   "state": "TRACK",
+   "found": [
+    "CORNER",
+    "FILTER",
+    "ROBOT"
+   ]
+  }
+ ]
+}

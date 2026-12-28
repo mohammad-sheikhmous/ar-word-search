@@ -1,0 +1,4 @@
+# OpenCV 5.1 draws the letters of cv.putText differently: one test with a generated sheet fails there
+opencv-python>=4.8,<5.1
+numpy>=1.24
+pillow>=9.0

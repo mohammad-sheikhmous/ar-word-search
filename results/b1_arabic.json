@@ -1,0 +1,253 @@
+{
+ "fonts": {
+  "arabic_holdout": [
+   "simpbdo",
+   "tradbdo",
+   "tahoma",
+   "segoeui",
+   "micross"
+  ],
+  "english_holdout": [
+   "verdana_bold",
+   "tahoma_bold",
+   "segoe_bold",
+   "courier_bold"
+  ]
+ },
+ "accuracy_by_condition": {
+  "english": {
+   "clean": 0.9423,
+   "cell 32px": 0.9519,
+   "cell 24px": 0.9519,
+   "cell 20px": 0.9712,
+   "cell 16px": 0.9615,
+   "cell 12px": 0.9519,
+   "blur 1.0": 0.9519,
+   "blur 1.5": 0.9712,
+   "noise 15": 0.8846
+  },
+  "arabic": {
+   "clean": 1.0,
+   "cell 32px": 1.0,
+   "cell 24px": 0.9929,
+   "cell 20px": 0.95,
+   "cell 16px": 0.9143,
+   "cell 12px": 0.7857,
+   "blur 1.0": 1.0,
+   "blur 1.5": 0.9786,
+   "noise 15": 1.0
+  },
+  "arabic_group_only": {
+   "clean": 1.0,
+   "cell 32px": 1.0,
+   "cell 24px": 1.0,
+   "cell 20px": 0.9786,
+   "cell 16px": 0.9929,
+   "cell 12px": 0.8643,
+   "blur 1.0": 1.0,
+   "blur 1.5": 1.0,
+   "noise 15": 1.0
+  }
+ },
+ "top3_arabic": 0.9913,
+ "dots": {
+  "clean": {
+   "dotted": 75,
+   "dots_found": 75,
+   "plain": 65,
+   "false_dots": 0,
+   "errors": 0,
+   "errors_lost_dots": 0,
+   "errors_wrong_group": 0,
+   "dots_found_percent": 100.0,
+   "false_dots_percent": 0.0
+  },
+  "cell 32px": {
+   "dotted": 75,
+   "dots_found": 75,
+   "plain": 65,
+   "false_dots": 0,
+   "errors": 0,
+   "errors_lost_dots": 0,
+   "errors_wrong_group": 0,
+   "dots_found_percent": 100.0,
+   "false_dots_percent": 0.0
+  },
+  "cell 24px": {
+   "dotted": 75,
+   "dots_found": 73,
+   "plain": 65,
+   "false_dots": 1,
+   "errors": 1,
+   "errors_lost_dots": 1,
+   "errors_wrong_group": 0,
+   "dots_found_percent": 97.3,
+   "false_dots_percent": 1.5
+  },
+  "cell 20px": {
+   "dotted": 75,
+   "dots_found": 69,
+   "plain": 65,
+   "false_dots": 0,
+   "errors": 7,
+   "errors_lost_dots": 2,
+   "errors_wrong_group": 3,
+   "dots_found_percent": 92.0,
+   "false_dots_percent": 0.0
+  },
+  "cell 16px": {
+   "dotted": 75,
+   "dots_found": 54,
+   "plain": 65,
+   "false_dots": 1,
+   "errors": 12,
+   "errors_lost_dots": 4,
+   "errors_wrong_group": 1,
+   "dots_found_percent": 72.0,
+   "false_dots_percent": 1.5
+  },
+  "cell 12px": {
+   "dotted": 75,
+   "dots_found": 48,
+   "plain": 65,
+   "false_dots": 20,
+   "errors": 30,
+   "errors_lost_dots": 1,
+   "errors_wrong_group": 19,
+   "dots_found_percent": 64.0,
+   "false_dots_percent": 30.8
+  },
+  "blur 1.0": {
+   "dotted": 75,
+   "dots_found": 75,
+   "plain": 65,
+   "false_dots": 0,
+   "errors": 0,
+   "errors_lost_dots": 0,
+   "errors_wrong_group": 0,
+   "dots_found_percent": 100.0,
+   "false_dots_percent": 0.0
+  },
+  "blur 1.5": {
+   "dotted": 75,
+   "dots_found": 70,
+   "plain": 65,
+   "false_dots": 0,
+   "errors": 3,
+   "errors_lost_dots": 2,
+   "errors_wrong_group": 0,
+   "dots_found_percent": 93.3,
+   "false_dots_percent": 0.0
+  },
+  "noise 15": {
+   "dotted": 75,
+   "dots_found": 75,
+   "plain": 65,
+   "false_dots": 0,
+   "errors": 0,
+   "errors_lost_dots": 0,
+   "errors_wrong_group": 0,
+   "dots_found_percent": 100.0,
+   "false_dots_percent": 0.0
+  }
+ },
+ "dot_weight_sweep": {
+  "0.0": 0.946,
+  "0.05": 0.9548,
+  "0.1": 0.9579,
+  "0.2": 0.954
+ },
+ "top_confusions_arabic": [
+  "ز read as ر: 1"
+ ],
+ "arabic_letter_numbers": {
+  "1": "ا",
+  "2": "ب",
+  "3": "ت",
+  "4": "ث",
+  "5": "ج",
+  "6": "ح",
+  "7": "خ",
+  "8": "د",
+  "9": "ذ",
+  "10": "ر",
+  "11": "ز",
+  "12": "س",
+  "13": "ش",
+  "14": "ص",
+  "15": "ض",
+  "16": "ط",
+  "17": "ظ",
+  "18": "ع",
+  "19": "غ",
+  "20": "ف",
+  "21": "ق",
+  "22": "ك",
+  "23": "ل",
+  "24": "م",
+  "25": "ن",
+  "26": "ه",
+  "27": "و",
+  "28": "ي"
+ },
+ "sheet_by_cell_size": [
+  {
+   "cell_px": 48,
+   "grid_found": true,
+   "letters_correct": 100,
+   "words_found": 8
+  },
+  {
+   "cell_px": 42,
+   "grid_found": true,
+   "letters_correct": 100,
+   "words_found": 8
+  },
+  {
+   "cell_px": 36,
+   "grid_found": true,
+   "letters_correct": 100,
+   "words_found": 8
+  },
+  {
+   "cell_px": 30,
+   "grid_found": true,
+   "letters_correct": 100,
+   "words_found": 8
+  },
+  {
+   "cell_px": 26,
+   "grid_found": true,
+   "letters_correct": 99,
+   "words_found": 8
+  },
+  {
+   "cell_px": 22,
+   "grid_found": true,
+   "letters_correct": 94,
+   "words_found": 6
+  },
+  {
+   "cell_px": 19,
+   "grid_found": true,
+   "letters_correct": 86,
+   "words_found": 4
+  },
+  {
+   "cell_px": 16,
+   "grid_found": true,
+   "letters_correct": 74,
+   "words_found": 2
+  },
+  {
+   "cell_px": 14,
+   "grid_found": true,
+   "letters_correct": 59,
+   "words_found": 1
+  },
+  {
+   "cell_px": 12,
+   "grid_found": false
+  }
+ ]
+}

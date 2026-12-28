@@ -1,0 +1,387 @@
+{
+ "iou": {
+  "synthetic 12x12 | shadow 0.0": {
+   "otsu": 0.804,
+   "adaptive": 1.0,
+   "bradley_adaptive": 0.971
+  },
+  "synthetic 12x12 | shadow 0.5": {
+   "otsu": 0.674,
+   "adaptive": 0.987,
+   "bradley_adaptive": 0.971
+  },
+  "synthetic 12x12 | shadow 0.75": {
+   "otsu": 0.755,
+   "adaptive": 0.974,
+   "bradley_adaptive": 0.97
+  },
+  "example_1.png | shadow 0.0": {
+   "otsu": 0.907,
+   "adaptive": 1.0,
+   "bradley_adaptive": 0.968
+  },
+  "example_1.png | shadow 0.5": {
+   "otsu": 0.102,
+   "adaptive": 0.99,
+   "bradley_adaptive": 0.968
+  },
+  "example_1.png | shadow 0.75": {
+   "otsu": 0.1,
+   "adaptive": 0.982,
+   "bradley_adaptive": 0.968
+  },
+  "example_2.jpg | shadow 0.0": {
+   "otsu": 0.819,
+   "adaptive": 1.0,
+   "bradley_adaptive": 0.949
+  },
+  "example_2.jpg | shadow 0.5": {
+   "otsu": 0.583,
+   "adaptive": 0.966,
+   "bradley_adaptive": 0.948
+  },
+  "example_2.jpg | shadow 0.75": {
+   "otsu": 0.559,
+   "adaptive": 0.932,
+   "bradley_adaptive": 0.947
+  }
+ },
+ "pipeline": [
+  {
+   "sheet": "synthetic 12x12",
+   "shadow": 0.0,
+   "normalise": "none",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "shadow": 0.0,
+   "normalise": "clahe",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "shadow": 0.0,
+   "normalise": "background",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "shadow": 0.0,
+   "normalise": "equalize",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "shadow": 0.5,
+   "normalise": "none",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "shadow": 0.5,
+   "normalise": "clahe",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "shadow": 0.5,
+   "normalise": "background",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "shadow": 0.5,
+   "normalise": "equalize",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "shadow": 0.75,
+   "normalise": "none",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "shadow": 0.75,
+   "normalise": "clahe",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "shadow": 0.75,
+   "normalise": "background",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "shadow": 0.75,
+   "normalise": "equalize",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "shadow": 0.9,
+   "normalise": "none",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "shadow": 0.9,
+   "normalise": "clahe",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "shadow": 0.9,
+   "normalise": "background",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "shadow": 0.9,
+   "normalise": "equalize",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "shadow": 0.0,
+   "normalise": "none",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "shadow": 0.0,
+   "normalise": "clahe",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "shadow": 0.0,
+   "normalise": "background",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "shadow": 0.0,
+   "normalise": "equalize",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "shadow": 0.5,
+   "normalise": "none",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "shadow": 0.5,
+   "normalise": "clahe",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "shadow": 0.5,
+   "normalise": "background",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "shadow": 0.5,
+   "normalise": "equalize",
+   "grid_found": true,
+   "read_accuracy": 0.93
+  },
+  {
+   "sheet": "example_1.png",
+   "shadow": 0.75,
+   "normalise": "none",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "shadow": 0.75,
+   "normalise": "clahe",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "shadow": 0.75,
+   "normalise": "background",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "shadow": 0.75,
+   "normalise": "equalize",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "shadow": 0.9,
+   "normalise": "none",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "shadow": 0.9,
+   "normalise": "clahe",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "shadow": 0.9,
+   "normalise": "background",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "shadow": 0.9,
+   "normalise": "equalize",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "shadow": 0.0,
+   "normalise": "none",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "shadow": 0.0,
+   "normalise": "clahe",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "shadow": 0.0,
+   "normalise": "background",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "shadow": 0.0,
+   "normalise": "equalize",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "shadow": 0.5,
+   "normalise": "none",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "shadow": 0.5,
+   "normalise": "clahe",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "shadow": 0.5,
+   "normalise": "background",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "shadow": 0.5,
+   "normalise": "equalize",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "shadow": 0.75,
+   "normalise": "none",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "shadow": 0.75,
+   "normalise": "clahe",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "shadow": 0.75,
+   "normalise": "background",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "shadow": 0.75,
+   "normalise": "equalize",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "shadow": 0.9,
+   "normalise": "none",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "shadow": 0.9,
+   "normalise": "clahe",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "shadow": 0.9,
+   "normalise": "background",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "shadow": 0.9,
+   "normalise": "equalize",
+   "grid_found": true,
+   "read_accuracy": 1.0
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "summary": {
+  "synthetic 12x12": {
+   "smallest_cell_px_grid_found": 11.1,
+   "smallest_cell_px_100pct": 16.9,
+   "smallest_cell_px_95pct": 14.0,
+   "smallest_cell_px_80pct": 12.6
+  },
+  "example_1.png": {
+   "smallest_cell_px_grid_found": 12.5,
+   "smallest_cell_px_100pct": 13.8,
+   "smallest_cell_px_95pct": 12.5,
+   "smallest_cell_px_80pct": 12.5
+  },
+  "example_2.jpg": {
+   "smallest_cell_px_grid_found": 10.5,
+   "smallest_cell_px_100pct": 11.6,
+   "smallest_cell_px_95pct": 10.5,
+   "smallest_cell_px_80pct": 10.5
+  }
+ },
+ "rows": [
+  {
+   "sheet": "synthetic 12x12",
+   "cell_px": 32.9,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "cell_px": 31.4,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "cell_px": 30.0,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "cell_px": 28.5,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "cell_px": 27.1,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "cell_px": 25.6,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "cell_px": 24.2,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "cell_px": 22.7,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "cell_px": 21.3,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "cell_px": 19.8,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "cell_px": 18.4,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "cell_px": 16.9,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "cell_px": 15.5,
+   "grid_found": true,
+   "read_accuracy": 0.9861
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "cell_px": 14.0,
+   "grid_found": true,
+   "read_accuracy": 0.9861
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "cell_px": 12.6,
+   "grid_found": true,
+   "read_accuracy": 0.9097
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "cell_px": 11.1,
+   "grid_found": true,
+   "read_accuracy": 0.7431
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "cell_px": 9.7,
+   "grid_found": false,
+   "read_accuracy": 0.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "cell_px": 8.2,
+   "grid_found": false,
+   "read_accuracy": 0.0
+  },
+  {
+   "sheet": "synthetic 12x12",
+   "cell_px": 6.8,
+   "grid_found": false,
+   "read_accuracy": 0.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 104.0,
+   "grid_found": false,
+   "read_accuracy": 0.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 94.0,
+   "grid_found": false,
+   "read_accuracy": 0.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 85.0,
+   "grid_found": false,
+   "read_accuracy": 0.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 76.8,
+   "grid_found": false,
+   "read_accuracy": 0.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 69.4,
+   "grid_found": false,
+   "read_accuracy": 0.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 62.8,
+   "grid_found": true,
+   "read_accuracy": 0.9
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 56.7,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 51.3,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 46.4,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 41.9,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 37.9,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 34.2,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 31.0,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 28.0,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 25.3,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 22.9,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 20.7,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 18.7,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 16.9,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 15.3,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 13.8,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_1.png",
+   "cell_px": 12.5,
+   "grid_found": true,
+   "read_accuracy": 0.96
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 38.8,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 35.1,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 31.7,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 28.7,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 25.9,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 23.4,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 21.2,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 19.2,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 17.3,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 15.7,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 14.2,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 12.8,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 11.6,
+   "grid_found": true,
+   "read_accuracy": 1.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 10.5,
+   "grid_found": true,
+   "read_accuracy": 0.9792
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 9.5,
+   "grid_found": false,
+   "read_accuracy": 0.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 8.5,
+   "grid_found": false,
+   "read_accuracy": 0.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 7.7,
+   "grid_found": false,
+   "read_accuracy": 0.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 7.0,
+   "grid_found": false,
+   "read_accuracy": 0.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 6.3,
+   "grid_found": false,
+   "read_accuracy": 0.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 5.7,
+   "grid_found": false,
+   "read_accuracy": 0.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 5.2,
+   "grid_found": false,
+   "read_accuracy": 0.0
+  },
+  {
+   "sheet": "example_2.jpg",
+   "cell_px": 4.7,
+   "grid_found": false,
+   "read_accuracy": 0.0
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+[
+ {
+  "video": "English1",
+  "frames": 16,
+  "grid_not_found": 0,
+  "letters_percent": 96.6,
+  "worst_frame_letters_percent": 86.3,
+  "words_percent": 90.6,
+  "absent_words_announced": 0,
+  "near_miss_words_announced": 6,
+  "near_miss_words_tested": 2656
+ },
+ {
+  "video": "English2",
+  "frames": 16,
+  "grid_not_found": 0,
+  "letters_percent": 99.1,
+  "worst_frame_letters_percent": 97.3,
+  "words_percent": 96.9,
+  "absent_words_announced": 0,
+  "near_miss_words_announced": 0,
+  "near_miss_words_tested": 2656
+ },
+ {
+  "video": "Arabic1",
+  "frames": 16,
+  "grid_not_found": 0,
+  "letters_percent": 88.8,
+  "worst_frame_letters_percent": 80.1,
+  "words_percent": 82.5,
+  "absent_words_announced": 0,
+  "near_miss_words_announced": 1,
+  "near_miss_words_tested": 1776
+ },
+ {
+  "video": "Arabic2",
+  "frames": 16,
+  "grid_not_found": 0,
+  "letters_percent": 91.4,
+  "worst_frame_letters_percent": 47.7,
+  "words_percent": 88.8,
+  "absent_words_announced": 0,
+  "near_miss_words_announced": 0,
+  "near_miss_words_tested": 1776
+ }
+]

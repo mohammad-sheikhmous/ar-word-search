@@ -1,0 +1,64 @@
+sheet,cell_px,grid_found,read_accuracy
+synthetic 12x12,32.9,True,1.0
+synthetic 12x12,31.4,True,1.0
+synthetic 12x12,30.0,True,1.0
+synthetic 12x12,28.5,True,1.0
+synthetic 12x12,27.1,True,1.0
+synthetic 12x12,25.6,True,1.0
+synthetic 12x12,24.2,True,1.0
+synthetic 12x12,22.7,True,1.0
+synthetic 12x12,21.3,True,1.0
+synthetic 12x12,19.8,True,1.0
+synthetic 12x12,18.4,True,1.0
+synthetic 12x12,16.9,True,1.0
+synthetic 12x12,15.5,True,0.9861
+synthetic 12x12,14.0,True,0.9861
+synthetic 12x12,12.6,True,0.9097
+synthetic 12x12,11.1,True,0.7431
+synthetic 12x12,9.7,False,0.0
+synthetic 12x12,8.2,False,0.0
+synthetic 12x12,6.8,False,0.0
+example_1.png,104.0,False,0.0
+example_1.png,94.0,False,0.0
+example_1.png,85.0,False,0.0
+example_1.png,76.8,False,0.0
+example_1.png,69.4,False,0.0
+example_1.png,62.8,True,0.9
+example_1.png,56.7,True,1.0
+example_1.png,51.3,True,1.0
+example_1.png,46.4,True,1.0
+example_1.png,41.9,True,1.0
+example_1.png,37.9,True,1.0
+example_1.png,34.2,True,1.0
+example_1.png,31.0,True,1.0
+example_1.png,28.0,True,1.0
+example_1.png,25.3,True,1.0
+example_1.png,22.9,True,1.0
+example_1.png,20.7,True,1.0
+example_1.png,18.7,True,1.0
+example_1.png,16.9,True,1.0
+example_1.png,15.3,True,1.0
+example_1.png,13.8,True,1.0
+example_1.png,12.5,True,0.96
+example_2.jpg,38.8,True,1.0
+example_2.jpg,35.1,True,1.0
+example_2.jpg,31.7,True,1.0
+example_2.jpg,28.7,True,1.0
+example_2.jpg,25.9,True,1.0
+example_2.jpg,23.4,True,1.0
+example_2.jpg,21.2,True,1.0
+example_2.jpg,19.2,True,1.0
+example_2.jpg,17.3,True,1.0
+example_2.jpg,15.7,True,1.0
+example_2.jpg,14.2,True,1.0
+example_2.jpg,12.8,True,1.0
+example_2.jpg,11.6,True,1.0
+example_2.jpg,10.5,True,0.9792
+example_2.jpg,9.5,False,0.0
+example_2.jpg,8.5,False,0.0
+example_2.jpg,7.7,False,0.0
+example_2.jpg,7.0,False,0.0
+example_2.jpg,6.3,False,0.0
+example_2.jpg,5.7,False,0.0
+example_2.jpg,5.2,False,0.0
+example_2.jpg,4.7,False,0.0

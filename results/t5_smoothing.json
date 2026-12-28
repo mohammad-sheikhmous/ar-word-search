@@ -1,0 +1,218 @@
+{
+ "example2 | noise 0.0 | off": {
+  "still": 0.092,
+  "moving": 0.705,
+  "all": 0.173,
+  "jitter_std_px": 0.012
+ },
+ "example2 | noise 0.0 | slow 0.25 fast 6.0 px": {
+  "still": 0.094,
+  "moving": 0.705,
+  "all": 0.521,
+  "jitter_std_px": 0.011
+ },
+ "example2 | noise 0.0 | slow 0.25 fast 3.0 px": {
+  "still": 0.094,
+  "moving": 0.705,
+  "all": 0.254,
+  "jitter_std_px": 0.011
+ },
+ "example2 | noise 0.0 | slow 0.25 fast 2.0 px": {
+  "still": 0.094,
+  "moving": 0.705,
+  "all": 0.232,
+  "jitter_std_px": 0.011
+ },
+ "example2 | noise 0.0 | slow 0.4 fast 2.0 px": {
+  "still": 0.093,
+  "moving": 0.705,
+  "all": 0.21,
+  "jitter_std_px": 0.011
+ },
+ "example2 | noise 0.0 | slow 0.5 fast 1.0 px": {
+  "still": 0.093,
+  "moving": 0.705,
+  "all": 0.176,
+  "jitter_std_px": 0.011
+ },
+ "example2 | noise 0.3 | off": {
+  "still": 0.59,
+  "moving": 0.943,
+  "all": 0.708,
+  "jitter_std_px": 0.297
+ },
+ "example2 | noise 0.3 | slow 0.25 fast 6.0 px": {
+  "still": 0.297,
+  "moving": 0.943,
+  "all": 0.641,
+  "jitter_std_px": 0.14
+ },
+ "example2 | noise 0.3 | slow 0.25 fast 3.0 px": {
+  "still": 0.346,
+  "moving": 0.943,
+  "all": 0.559,
+  "jitter_std_px": 0.172
+ },
+ "example2 | noise 0.3 | slow 0.25 fast 2.0 px": {
+  "still": 0.447,
+  "moving": 0.943,
+  "all": 0.583,
+  "jitter_std_px": 0.207
+ },
+ "example2 | noise 0.3 | slow 0.4 fast 2.0 px": {
+  "still": 0.512,
+  "moving": 0.943,
+  "all": 0.64,
+  "jitter_std_px": 0.249
+ },
+ "example2 | noise 0.3 | slow 0.5 fast 1.0 px": {
+  "still": 0.59,
+  "moving": 0.943,
+  "all": 0.708,
+  "jitter_std_px": 0.297
+ },
+ "example2 | noise 0.6 | off": {
+  "still": 1.16,
+  "moving": 1.474,
+  "all": 1.259,
+  "jitter_std_px": 0.594
+ },
+ "example2 | noise 0.6 | slow 0.25 fast 6.0 px": {
+  "still": 0.655,
+  "moving": 1.467,
+  "all": 0.92,
+  "jitter_std_px": 0.345
+ },
+ "example2 | noise 0.6 | slow 0.25 fast 3.0 px": {
+  "still": 0.968,
+  "moving": 1.467,
+  "all": 1.117,
+  "jitter_std_px": 0.493
+ },
+ "example2 | noise 0.6 | slow 0.25 fast 2.0 px": {
+  "still": 1.151,
+  "moving": 1.467,
+  "all": 1.214,
+  "jitter_std_px": 0.579
+ },
+ "example2 | noise 0.6 | slow 0.4 fast 2.0 px": {
+  "still": 1.155,
+  "moving": 1.474,
+  "all": 1.256,
+  "jitter_std_px": 0.591
+ },
+ "example2 | noise 0.6 | slow 0.5 fast 1.0 px": {
+  "still": 1.16,
+  "moving": 1.474,
+  "all": 1.259,
+  "jitter_std_px": 0.594
+ },
+ "synthetic | noise 0.0 | off": {
+  "still": 0.771,
+  "moving": 1.002,
+  "all": 0.751,
+  "jitter_std_px": 0.015
+ },
+ "synthetic | noise 0.0 | slow 0.25 fast 6.0 px": {
+  "still": 0.763,
+  "moving": 1.002,
+  "all": 0.783,
+  "jitter_std_px": 0.014
+ },
+ "synthetic | noise 0.0 | slow 0.25 fast 3.0 px": {
+  "still": 0.763,
+  "moving": 1.002,
+  "all": 0.759,
+  "jitter_std_px": 0.014
+ },
+ "synthetic | noise 0.0 | slow 0.25 fast 2.0 px": {
+  "still": 0.762,
+  "moving": 1.002,
+  "all": 0.756,
+  "jitter_std_px": 0.014
+ },
+ "synthetic | noise 0.0 | slow 0.4 fast 2.0 px": {
+  "still": 0.764,
+  "moving": 1.002,
+  "all": 0.747,
+  "jitter_std_px": 0.014
+ },
+ "synthetic | noise 0.0 | slow 0.5 fast 1.0 px": {
+  "still": 0.766,
+  "moving": 1.002,
+  "all": 0.75,
+  "jitter_std_px": 0.014
+ },
+ "synthetic | noise 0.3 | off": {
+  "still": 0.978,
+  "moving": 1.226,
+  "all": 1.04,
+  "jitter_std_px": 0.299
+ },
+ "synthetic | noise 0.3 | slow 0.25 fast 6.0 px": {
+  "still": 0.809,
+  "moving": 1.226,
+  "all": 0.911,
+  "jitter_std_px": 0.144
+ },
+ "synthetic | noise 0.3 | slow 0.25 fast 3.0 px": {
+  "still": 0.843,
+  "moving": 1.226,
+  "all": 0.908,
+  "jitter_std_px": 0.175
+ },
+ "synthetic | noise 0.3 | slow 0.25 fast 2.0 px": {
+  "still": 0.871,
+  "moving": 1.226,
+  "all": 0.932,
+  "jitter_std_px": 0.21
+ },
+ "synthetic | noise 0.3 | slow 0.4 fast 2.0 px": {
+  "still": 0.923,
+  "moving": 1.226,
+  "all": 0.972,
+  "jitter_std_px": 0.252
+ },
+ "synthetic | noise 0.3 | slow 0.5 fast 1.0 px": {
+  "still": 0.978,
+  "moving": 1.226,
+  "all": 1.04,
+  "jitter_std_px": 0.299
+ },
+ "synthetic | noise 0.6 | off": {
+  "still": 1.45,
+  "moving": 1.602,
+  "all": 1.49,
+  "jitter_std_px": 0.596
+ },
+ "synthetic | noise 0.6 | slow 0.25 fast 6.0 px": {
+  "still": 1.064,
+  "moving": 1.602,
+  "all": 1.212,
+  "jitter_std_px": 0.348
+ },
+ "synthetic | noise 0.6 | slow 0.25 fast 3.0 px": {
+  "still": 1.276,
+  "moving": 1.602,
+  "all": 1.359,
+  "jitter_std_px": 0.496
+ },
+ "synthetic | noise 0.6 | slow 0.25 fast 2.0 px": {
+  "still": 1.438,
+  "moving": 1.602,
+  "all": 1.488,
+  "jitter_std_px": 0.582
+ },
+ "synthetic | noise 0.6 | slow 0.4 fast 2.0 px": {
+  "still": 1.45,
+  "moving": 1.602,
+  "all": 1.49,
+  "jitter_std_px": 0.593
+ },
+ "synthetic | noise 0.6 | slow 0.5 fast 1.0 px": {
+  "still": 1.45,
+  "moving": 1.602,
+  "all": 1.49,
+  "jitter_std_px": 0.596
+ }
+}

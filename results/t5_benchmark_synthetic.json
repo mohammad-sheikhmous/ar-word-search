@@ -1,0 +1,95 @@
+{
+ "video": "videos/synthetic.mp4",
+ "frames": 360,
+ "window_shown": false,
+ "cpu_count": 8,
+ "loop_ms": {
+  "median": 20.7,
+  "p95": 29.38,
+  "n": 330
+ },
+ "throughput_frames_per_s_no_window": 48.3,
+ "stage_ms_median": {
+  "read": 2.95,
+  "track": 11.24,
+  "draw": 6.14,
+  "track.prepare": 0.83,
+  "track.detect": 82.18,
+  "track.flow": 6.99,
+  "track.similarity": 2.65,
+  "track.read": 0.1
+ },
+ "stage_ms_p95": {
+  "read": 3.86,
+  "track": 16.26,
+  "draw": 8.66,
+  "track.prepare": 1.18,
+  "track.detect": 205.82,
+  "track.flow": 9.73,
+  "track.similarity": 4.15,
+  "track.read": 0.27
+ },
+ "states": {
+  "READ": 17,
+  "LOCK": 2,
+  "TRACK": 341
+ },
+ "first_track_frame": 19,
+ "found": [
+  "CAMERA",
+  "KERNEL",
+  "PIXEL"
+ ],
+ "tracker": {
+  "frames": 360,
+  "detections": 14,
+  "detection_percent": 3.9,
+  "answers_recalled": 0,
+  "lk_reprojection_px": {
+   "median": 0.05,
+   "p95": 0.94,
+   "n": 357
+  },
+  "corner_vs_fresh_detection_px": {
+   "median": 0.21,
+   "p95": 1.31,
+   "n": 10
+  }
+ },
+ "corner_error_px": {
+  "all_raw": {
+   "median": 0.75,
+   "p95": 1.32,
+   "n": 341
+  },
+  "all_smoothed": {
+   "median": 0.78,
+   "p95": 1.42,
+   "n": 341
+  },
+  "still_raw": {
+   "median": 0.77,
+   "p95": 0.78,
+   "n": 60
+  },
+  "still_smoothed": {
+   "median": 0.76,
+   "p95": 0.78,
+   "n": 60
+  },
+  "moving_raw": {
+   "median": 1.0,
+   "p95": 1.75,
+   "n": 60
+  },
+  "moving_smoothed": {
+   "median": 1.0,
+   "p95": 1.75,
+   "n": 60
+  }
+ },
+ "jitter_px_std_still": {
+  "raw": 0.015,
+  "smoothed": 0.014
+ }
+}

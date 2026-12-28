@@ -1,0 +1,899 @@
+{
+ "opencv": "5.0.0",
+ "numpy": "2.3.5",
+ "project_on_top_of_t6": {
+  "data": "single images, unchanged project code (detect + solve)",
+  "rows": [
+   {
+    "image": "example_1.png",
+    "grid": true,
+    "grid_with_t6": true,
+    "same_letters": 100,
+    "cells": 100,
+    "same_words": true,
+    "correct_opencv": 100,
+    "correct_t6": 100,
+    "t6_calls": {
+     "getPerspectiveTransform": 4,
+     "warpPerspective": 3,
+     "connectedComponentsWithStats": 12,
+     "perspectiveTransform": 2,
+     "dilate": 1
+    }
+   },
+   {
+    "image": "example_2.jpg",
+    "grid": true,
+    "grid_with_t6": true,
+    "same_letters": 144,
+    "cells": 144,
+    "same_words": true,
+    "t6_calls": {
+     "getPerspectiveTransform": 6,
+     "warpPerspective": 5,
+     "connectedComponentsWithStats": 21,
+     "perspectiveTransform": 2,
+     "dilate": 2
+    }
+   },
+   {
+    "image": "1.jpg",
+    "grid": true,
+    "grid_with_t6": true,
+    "same_letters": 100,
+    "cells": 100,
+    "same_words": true,
+    "correct_opencv": 100,
+    "correct_t6": 100,
+    "t6_calls": {
+     "getPerspectiveTransform": 4,
+     "warpPerspective": 3,
+     "connectedComponentsWithStats": 30,
+     "perspectiveTransform": 2,
+     "dilate": 8
+    }
+   },
+   {
+    "image": "2.jpg",
+    "grid": true,
+    "grid_with_t6": true,
+    "same_letters": 100,
+    "cells": 100,
+    "same_words": true,
+    "correct_opencv": 100,
+    "correct_t6": 100,
+    "t6_calls": {
+     "getPerspectiveTransform": 4,
+     "warpPerspective": 3,
+     "connectedComponentsWithStats": 13,
+     "perspectiveTransform": 2,
+     "dilate": 4
+    }
+   },
+   {
+    "image": "3.jpg",
+    "grid": true,
+    "grid_with_t6": true,
+    "same_letters": 100,
+    "cells": 100,
+    "same_words": true,
+    "correct_opencv": 100,
+    "correct_t6": 100,
+    "t6_calls": {
+     "getPerspectiveTransform": 4,
+     "warpPerspective": 3,
+     "connectedComponentsWithStats": 10,
+     "perspectiveTransform": 2,
+     "dilate": 4
+    }
+   },
+   {
+    "image": "4.jpg",
+    "grid": true,
+    "grid_with_t6": true,
+    "same_letters": 100,
+    "cells": 100,
+    "same_words": true,
+    "correct_opencv": 100,
+    "correct_t6": 100,
+    "t6_calls": {
+     "getPerspectiveTransform": 4,
+     "warpPerspective": 3,
+     "connectedComponentsWithStats": 11,
+     "perspectiveTransform": 2,
+     "dilate": 2
+    }
+   },
+   {
+    "image": "5.jpg",
+    "grid": true,
+    "grid_with_t6": true,
+    "same_letters": 100,
+    "cells": 100,
+    "same_words": true,
+    "correct_opencv": 100,
+    "correct_t6": 100,
+    "t6_calls": {
+     "getPerspectiveTransform": 4,
+     "warpPerspective": 3,
+     "connectedComponentsWithStats": 14,
+     "perspectiveTransform": 2,
+     "dilate": 4
+    }
+   },
+   {
+    "image": "6.jpg",
+    "grid": true,
+    "grid_with_t6": true,
+    "same_letters": 100,
+    "cells": 100,
+    "same_words": true,
+    "correct_opencv": 97,
+    "correct_t6": 97,
+    "t6_calls": {
+     "connectedComponentsWithStats": 11,
+     "findHomography": 1,
+     "perspectiveTransform": 1,
+     "dilate": 2
+    }
+   },
+   {
+    "image": "7.jpg",
+    "grid": true,
+    "grid_with_t6": true,
+    "same_letters": 100,
+    "cells": 100,
+    "same_words": true,
+    "correct_opencv": 100,
+    "correct_t6": 100,
+    "t6_calls": {
+     "getPerspectiveTransform": 4,
+     "warpPerspective": 3,
+     "connectedComponentsWithStats": 10,
+     "perspectiveTransform": 2,
+     "dilate": 2
+    }
+   },
+   {
+    "image": "8.jpg",
+    "grid": true,
+    "grid_with_t6": true,
+    "same_letters": 100,
+    "cells": 100,
+    "same_words": true,
+    "correct_opencv": 100,
+    "correct_t6": 100,
+    "t6_calls": {
+     "getPerspectiveTransform": 4,
+     "warpPerspective": 3,
+     "connectedComponentsWithStats": 10,
+     "perspectiveTransform": 2,
+     "dilate": 2
+    }
+   },
+   {
+    "image": "9.jpg",
+    "grid": true,
+    "grid_with_t6": true,
+    "same_letters": 100,
+    "cells": 100,
+    "same_words": true,
+    "correct_opencv": 100,
+    "correct_t6": 100,
+    "t6_calls": {
+     "getPerspectiveTransform": 4,
+     "warpPerspective": 3,
+     "connectedComponentsWithStats": 9,
+     "perspectiveTransform": 2,
+     "dilate": 2
+    }
+   },
+   {
+    "image": "10.jpg",
+    "grid": true,
+    "grid_with_t6": true,
+    "same_letters": 100,
+    "cells": 100,
+    "same_words": true,
+    "correct_opencv": 100,
+    "correct_t6": 100,
+    "t6_calls": {
+     "getPerspectiveTransform": 4,
+     "warpPerspective": 3,
+     "connectedComponentsWithStats": 47,
+     "perspectiveTransform": 2,
+     "dilate": 8
+    }
+   },
+   {
+    "image": "11.jpg",
+    "grid": true,
+    "grid_with_t6": true,
+    "same_letters": 100,
+    "cells": 100,
+    "same_words": true,
+    "correct_opencv": 100,
+    "correct_t6": 100,
+    "t6_calls": {
+     "getPerspectiveTransform": 4,
+     "warpPerspective": 3,
+     "connectedComponentsWithStats": 46,
+     "perspectiveTransform": 2,
+     "dilate": 6
+    }
+   },
+   {
+    "image": "12.jpg",
+    "grid": true,
+    "grid_with_t6": true,
+    "same_letters": 100,
+    "cells": 100,
+    "same_words": true,
+    "correct_opencv": 100,
+    "correct_t6": 100,
+    "t6_calls": {
+     "getPerspectiveTransform": 4,
+     "warpPerspective": 3,
+     "connectedComponentsWithStats": 26,
+     "perspectiveTransform": 2,
+     "dilate": 4
+    }
+   },
+   {
+    "image": "13.jpg",
+    "grid": true,
+    "grid_with_t6": true,
+    "same_letters": 100,
+    "cells": 100,
+    "same_words": true,
+    "correct_opencv": 100,
+    "correct_t6": 100,
+    "t6_calls": {
+     "getPerspectiveTransform": 4,
+     "warpPerspective": 3,
+     "connectedComponentsWithStats": 29,
+     "perspectiveTransform": 2,
+     "dilate": 4
+    }
+   },
+   {
+    "image": "14.jpg",
+    "grid": true,
+    "grid_with_t6": true,
+    "same_letters": 100,
+    "cells": 100,
+    "same_words": true,
+    "correct_opencv": 100,
+    "correct_t6": 100,
+    "t6_calls": {
+     "getPerspectiveTransform": 4,
+     "warpPerspective": 3,
+     "connectedComponentsWithStats": 9,
+     "perspectiveTransform": 2,
+     "dilate": 2
+    }
+   }
+  ]
+ },
+ "homography": {
+  "data": "grid corners of 16 project images",
+  "max_corner_gap_px": 1.1649947896102825e-06
+ },
+ "normalisation": {
+  "data": "GENERATED pairs, 60 random poses, error at the corners of the area",
+  "rows": {
+   "points on the whole grid": {
+    "normalised": {
+     "median_px": 0.9830055151298445,
+     "p90_px": 1.550971109661238
+    },
+    "not_normalised": {
+     "median_px": 0.9490515799459807,
+     "p90_px": 1.5547598045733948
+    }
+   },
+   "points on 2x2 cells only": {
+    "normalised": {
+     "median_px": 0.882387197058697,
+     "p90_px": 1.5025584670999594
+    },
+    "not_normalised": {
+     "median_px": 3.2529702957467452,
+     "p90_px": 9.886757406895153
+    }
+   }
+  }
+ },
+ "ransac_generated": {
+  "data": "GENERATED pairs, 30 random poses per row, error at the grid corners vs the true homography",
+  "rows": [
+   {
+    "outliers": 0.0,
+    "dlt_all_points": {
+     "median_px": 0.31855041692768715,
+     "max_px": 0.6394440511688335
+    },
+    "our_ransac": {
+     "median_px": 0.31855041692768715,
+     "max_px": 0.6394440511688335
+    },
+    "opencv_ransac": {
+     "median_px": 0.32229619270802023,
+     "max_px": 0.9234750557005292
+    }
+   },
+   {
+    "outliers": 0.2,
+    "dlt_all_points": {
+     "median_px": 1565.3166702010808,
+     "max_px": 157799.4378138104
+    },
+    "our_ransac": {
+     "median_px": 0.3356170306132451,
+     "max_px": 0.7152484787849867
+    },
+    "opencv_ransac": {
+     "median_px": 0.3615885335819482,
+     "max_px": 0.7925528696601368
+    }
+   },
+   {
+    "outliers": 0.4,
+    "dlt_all_points": {
+     "median_px": 1426.7490304532676,
+     "max_px": 31719.51692805135
+    },
+    "our_ransac": {
+     "median_px": 0.40661950012243936,
+     "max_px": 0.673677096368528
+    },
+    "opencv_ransac": {
+     "median_px": 0.39132058870244557,
+     "max_px": 0.6624187117291096
+    }
+   },
+   {
+    "outliers": 0.6,
+    "dlt_all_points": {
+     "median_px": 1587.9654860118424,
+     "max_px": 14425.874028532678
+    },
+    "our_ransac": {
+     "median_px": 0.547953412788676,
+     "max_px": 0.8869787035898182
+    },
+    "opencv_ransac": {
+     "median_px": 0.5207501513683351,
+     "max_px": 0.8971648729355115
+    }
+   }
+  ]
+ },
+ "ransac_photos": {
+  "data": "ORB matches example_1 -> real photos; corner error against the grid the project detected",
+  "rows": [
+   {
+    "photo": "1.jpg",
+    "pairs": 52,
+    "our_inliers": 11,
+    "opencv_inliers": 11,
+    "enough_inliers": true,
+    "our_corner_error_px": 5.907938144734561,
+    "opencv_corner_error_px": 19.353990518918167,
+    "our_vs_opencv_px": 17.034700346754992
+   },
+   {
+    "photo": "2.jpg",
+    "pairs": 43,
+    "our_inliers": 14,
+    "opencv_inliers": 14,
+    "enough_inliers": true,
+    "our_corner_error_px": 8.881542283289322,
+    "opencv_corner_error_px": 8.635406553700792,
+    "our_vs_opencv_px": 0.24647597037623442
+   },
+   {
+    "photo": "3.jpg",
+    "pairs": 69,
+    "our_inliers": 15,
+    "opencv_inliers": 15,
+    "enough_inliers": true,
+    "our_corner_error_px": 9.5138691912241,
+    "opencv_corner_error_px": 9.510485951502307,
+    "our_vs_opencv_px": 0.23589036738599767
+   },
+   {
+    "photo": "4.jpg",
+    "pairs": 118,
+    "our_inliers": 33,
+    "opencv_inliers": 32,
+    "enough_inliers": true,
+    "our_corner_error_px": 13.900260867546297,
+    "opencv_corner_error_px": 30.296275254696482,
+    "our_vs_opencv_px": 19.444893267826952
+   },
+   {
+    "photo": "5.jpg",
+    "pairs": 96,
+    "our_inliers": 38,
+    "opencv_inliers": 38,
+    "enough_inliers": true,
+    "our_corner_error_px": 5.475839970110212,
+    "opencv_corner_error_px": 5.483624008998792,
+    "our_vs_opencv_px": 0.20501295109738785
+   },
+   {
+    "photo": "6.jpg",
+    "pairs": 121,
+    "our_inliers": 46,
+    "opencv_inliers": 46,
+    "enough_inliers": true,
+    "our_corner_error_px": 13.013563598926721,
+    "opencv_corner_error_px": 12.926931976590023,
+    "our_vs_opencv_px": 0.11118330525106493
+   },
+   {
+    "photo": "7.jpg",
+    "pairs": 122,
+    "our_inliers": 46,
+    "opencv_inliers": 45,
+    "enough_inliers": true,
+    "our_corner_error_px": 8.261686295806818,
+    "opencv_corner_error_px": 7.953122372308065,
+    "our_vs_opencv_px": 6.344219853240361
+   },
+   {
+    "photo": "8.jpg",
+    "pairs": 94,
+    "our_inliers": 30,
+    "opencv_inliers": 30,
+    "enough_inliers": true,
+    "our_corner_error_px": 8.478147597394825,
+    "opencv_corner_error_px": 7.522680669871595,
+    "our_vs_opencv_px": 0.9697481389379228
+   },
+   {
+    "photo": "9.jpg",
+    "pairs": 93,
+    "our_inliers": 37,
+    "opencv_inliers": 37,
+    "enough_inliers": true,
+    "our_corner_error_px": 9.795348514370755,
+    "opencv_corner_error_px": 9.78815852354161,
+    "our_vs_opencv_px": 0.07070635887062628
+   },
+   {
+    "photo": "10.jpg",
+    "pairs": 210,
+    "our_inliers": 113,
+    "opencv_inliers": 113,
+    "enough_inliers": true,
+    "our_corner_error_px": 4.900024929167881,
+    "opencv_corner_error_px": 4.901728428024844,
+    "our_vs_opencv_px": 0.015027208114476023
+   },
+   {
+    "photo": "11.jpg",
+    "pairs": 254,
+    "our_inliers": 115,
+    "opencv_inliers": 115,
+    "enough_inliers": true,
+    "our_corner_error_px": 6.908926397406581,
+    "opencv_corner_error_px": 6.964072963014819,
+    "our_vs_opencv_px": 0.3062103226526456
+   },
+   {
+    "photo": "12.jpg",
+    "pairs": 153,
+    "our_inliers": 51,
+    "opencv_inliers": 52,
+    "enough_inliers": true,
+    "our_corner_error_px": 17.420205358755556,
+    "opencv_corner_error_px": 20.015490907325795,
+    "our_vs_opencv_px": 16.96964036600306
+   },
+   {
+    "photo": "13.jpg",
+    "pairs": 144,
+    "our_inliers": 54,
+    "opencv_inliers": 54,
+    "enough_inliers": true,
+    "our_corner_error_px": 14.823730004360598,
+    "opencv_corner_error_px": 14.820214044738867,
+    "our_vs_opencv_px": 2.6561947027985906
+   },
+   {
+    "photo": "14.jpg",
+    "pairs": 128,
+    "our_inliers": 44,
+    "opencv_inliers": 44,
+    "enough_inliers": true,
+    "our_corner_error_px": 14.335028127298017,
+    "opencv_corner_error_px": 14.287156957463841,
+    "our_vs_opencv_px": 0.21390208299948008
+   }
+  ]
+ },
+ "warp": {
+  "data": "16 project images, grey levels 0-255",
+  "rows": [
+   {
+    "image": "example_1.png",
+    "photo_to_grid": {
+     "mean": 0.0002546296296296296,
+     "max": 1,
+     "within_1_percent": 100.0
+    },
+    "photo_to_grid_rounded_1_32": {
+     "mean": 0.05076678240740741,
+     "max": 4,
+     "within_1_percent": 98.89496527777779
+    },
+    "grid_to_photo": {
+     "mean": 0.0001159645488029466,
+     "max": 1,
+     "within_1_percent": 100.0
+    }
+   },
+   {
+    "image": "example_2.jpg",
+    "photo_to_grid": {
+     "mean": 0.00037776491769547327,
+     "max": 1,
+     "within_1_percent": 100.0
+    },
+    "photo_to_grid_rounded_1_32": {
+     "mean": 0.11111713927469136,
+     "max": 3,
+     "within_1_percent": 99.53010464891975
+    },
+    "grid_to_photo": {
+     "mean": 4.2860243055555554e-05,
+     "max": 1,
+     "within_1_percent": 100.0
+    }
+   },
+   {
+    "image": "1.jpg",
+    "photo_to_grid": {
+     "mean": 0.00012876157407407408,
+     "max": 1,
+     "within_1_percent": 100.0
+    },
+    "photo_to_grid_rounded_1_32": {
+     "mean": 0.03602864583333333,
+     "max": 1,
+     "within_1_percent": 100.0
+    },
+    "grid_to_photo": {
+     "mean": 2.44140625e-05,
+     "max": 1,
+     "within_1_percent": 100.0
+    }
+   },
+   {
+    "image": "2.jpg",
+    "photo_to_grid": {
+     "mean": 7.523148148148149e-05,
+     "max": 1,
+     "within_1_percent": 100.0
+    },
+    "photo_to_grid_rounded_1_32": {
+     "mean": 0.02611689814814815,
+     "max": 2,
+     "within_1_percent": 99.9988425925926
+    },
+    "grid_to_photo": {
+     "mean": 2.5770399305555555e-05,
+     "max": 1,
+     "within_1_percent": 100.0
+    }
+   },
+   {
+    "image": "3.jpg",
+    "photo_to_grid": {
+     "mean": 0.00017216435185185184,
+     "max": 1,
+     "within_1_percent": 100.0
+    },
+    "photo_to_grid_rounded_1_32": {
+     "mean": 0.030888310185185185,
+     "max": 1,
+     "within_1_percent": 100.0
+    },
+    "grid_to_photo": {
+     "mean": 2.2243923611111112e-05,
+     "max": 1,
+     "within_1_percent": 100.0
+    }
+   },
+   {
+    "image": "4.jpg",
+    "photo_to_grid": {
+     "mean": 0.00011429398148148148,
+     "max": 1,
+     "within_1_percent": 100.0
+    },
+    "photo_to_grid_rounded_1_32": {
+     "mean": 0.025753761574074073,
+     "max": 2,
+     "within_1_percent": 99.9972511574074
+    },
+    "grid_to_photo": {
+     "mean": 2.0073784722222223e-05,
+     "max": 1,
+     "within_1_percent": 100.0
+    }
+   },
+   {
+    "image": "5.jpg",
+    "photo_to_grid": {
+     "mean": 9.98263888888889e-05,
+     "max": 1,
+     "within_1_percent": 100.0
+    },
+    "photo_to_grid_rounded_1_32": {
+     "mean": 0.03099247685185185,
+     "max": 2,
+     "within_1_percent": 99.99392361111111
+    },
+    "grid_to_photo": {
+     "mean": 2.5227864583333333e-05,
+     "max": 1,
+     "within_1_percent": 100.0
+    }
+   },
+   {
+    "image": "6.jpg",
+    "photo_to_grid": {
+     "mean": 8.246527777777778e-05,
+     "max": 1,
+     "within_1_percent": 100.0
+    },
+    "photo_to_grid_rounded_1_32": {
+     "mean": 0.026767939814814814,
+     "max": 2,
+     "within_1_percent": 99.99508101851852
+    },
+    "grid_to_photo": {
+     "mean": 3.2823350694444446e-05,
+     "max": 1,
+     "within_1_percent": 100.0
+    }
+   },
+   {
+    "image": "7.jpg",
+    "photo_to_grid": {
+     "mean": 0.00012876157407407408,
+     "max": 1,
+     "within_1_percent": 100.0
+    },
+    "photo_to_grid_rounded_1_32": {
+     "mean": 0.03240885416666667,
+     "max": 1,
+     "within_1_percent": 100.0
+    },
+    "grid_to_photo": {
+     "mean": 2.0345052083333332e-05,
+     "max": 1,
+     "within_1_percent": 100.0
+    }
+   },
+   {
+    "image": "8.jpg",
+    "photo_to_grid": {
+     "mean": 0.00014178240740740742,
+     "max": 1,
+     "within_1_percent": 100.0
+    },
+    "photo_to_grid_rounded_1_32": {
+     "mean": 0.03797019675925926,
+     "max": 1,
+     "within_1_percent": 100.0
+    },
+    "grid_to_photo": {
+     "mean": 1.5190972222222222e-05,
+     "max": 1,
+     "within_1_percent": 100.0
+    }
+   },
+   {
+    "image": "9.jpg",
+    "photo_to_grid": {
+     "mean": 0.00011863425925925926,
+     "max": 1,
+     "within_1_percent": 100.0
+    },
+    "photo_to_grid_rounded_1_32": {
+     "mean": 0.04224392361111111,
+     "max": 2,
+     "within_1_percent": 99.99421296296296
+    },
+    "grid_to_photo": {
+     "mean": 1.8988715277777778e-05,
+     "max": 1,
+     "within_1_percent": 100.0
+    }
+   },
+   {
+    "image": "10.jpg",
+    "photo_to_grid": {
+     "mean": 0.00014467592592592592,
+     "max": 1,
+     "within_1_percent": 100.0
+    },
+    "photo_to_grid_rounded_1_32": {
+     "mean": 0.04603298611111111,
+     "max": 2,
+     "within_1_percent": 99.93070023148148
+    },
+    "grid_to_photo": {
+     "mean": 4.638671875e-05,
+     "max": 1,
+     "within_1_percent": 100.0
+    }
+   },
+   {
+    "image": "11.jpg",
+    "photo_to_grid": {
+     "mean": 0.00014756944444444445,
+     "max": 1,
+     "within_1_percent": 100.0
+    },
+    "photo_to_grid_rounded_1_32": {
+     "mean": 0.04574363425925926,
+     "max": 2,
+     "within_1_percent": 99.94878472222221
+    },
+    "grid_to_photo": {
+     "mean": 5.9136284722222224e-05,
+     "max": 1,
+     "within_1_percent": 100.0
+    }
+   },
+   {
+    "image": "12.jpg",
+    "photo_to_grid": {
+     "mean": 0.00015190972222222222,
+     "max": 1,
+     "within_1_percent": 100.0
+    },
+    "photo_to_grid_rounded_1_32": {
+     "mean": 0.040844907407407406,
+     "max": 2,
+     "within_1_percent": 99.98958333333333
+    },
+    "grid_to_photo": {
+     "mean": 5.859375e-05,
+     "max": 1,
+     "within_1_percent": 100.0
+    }
+   },
+   {
+    "image": "13.jpg",
+    "photo_to_grid": {
+     "mean": 0.00016059027777777778,
+     "max": 1,
+     "within_1_percent": 100.0
+    },
+    "photo_to_grid_rounded_1_32": {
+     "mean": 0.039878472222222225,
+     "max": 2,
+     "within_1_percent": 99.98726851851852
+    },
+    "grid_to_photo": {
+     "mean": 4.096137152777778e-05,
+     "max": 1,
+     "within_1_percent": 100.0
+    }
+   },
+   {
+    "image": "14.jpg",
+    "photo_to_grid": {
+     "mean": 0.00016203703703703703,
+     "max": 1,
+     "within_1_percent": 100.0
+    },
+    "photo_to_grid_rounded_1_32": {
+     "mean": 0.03896412037037037,
+     "max": 2,
+     "within_1_percent": 99.99782986111111
+    },
+    "grid_to_photo": {
+     "mean": 3.743489583333333e-05,
+     "max": 1,
+     "within_1_percent": 100.0
+    }
+   }
+  ]
+ },
+ "matching": {
+  "data": "48 searches in 16 rectified grids",
+  "max_score_gap": 0.007913137034188614,
+  "same_best_position": "48/48"
+ },
+ "morphology": {
+  "data": "ink masks of 16 project images, 3 kernels",
+  "different_pixels": {
+   "erode": 0,
+   "dilate": 0,
+   "open": 0,
+   "close": 0
+  },
+  "blobs_compared": 274756,
+  "all_blobs_identical": true
+ },
+ "ncc_vs_ssd": {
+  "data": "76 cells, 24 letters; same printed font in template and test, so this compares NCC with SSD and is not the accuracy of the app",
+  "example_1_changed_light": {
+   "unchanged": {
+    "ncc_percent": 100.0,
+    "ssd_percent": 100.0
+   },
+   "darker: 0.4 I": {
+    "ncc_percent": 100.0,
+    "ssd_percent": 36.8
+   },
+   "low contrast: 0.3 I + 100": {
+    "ncc_percent": 100.0,
+    "ssd_percent": 100.0
+   },
+   "shadow ramp 1.0 -> 0.3": {
+    "ncc_percent": 100.0,
+    "ssd_percent": 78.9
+   }
+  },
+  "real_photos": {
+   "1.jpg": {
+    "ncc_percent": 100.0,
+    "ssd_percent": 19.7
+   },
+   "2.jpg": {
+    "ncc_percent": 100.0,
+    "ssd_percent": 17.1
+   },
+   "4.jpg": {
+    "ncc_percent": 100.0,
+    "ssd_percent": 28.9
+   },
+   "8.jpg": {
+    "ncc_percent": 100.0,
+    "ssd_percent": 23.7
+   },
+   "11.jpg": {
+    "ncc_percent": 100.0,
+    "ssd_percent": 100.0
+   }
+  }
+ },
+ "speed": {
+  "machine": "AMD64, 8 logical CPUs",
+  "unit": "ms, median of 7",
+  "rows": {
+   "homography, 4 points": {
+    "t6_numpy": 0.432,
+    "opencv": 0.013
+   },
+   "RANSAC, 150 pairs, 30 % wrong": {
+    "t6_numpy": 12.25,
+    "opencv": 1.237
+   },
+   "warp to 576x576": {
+    "t6_numpy": 75.578,
+    "opencv": 0.408
+   },
+   "NCC, 36x36 letter in the grid": {
+    "t6_numpy": 64.38,
+    "opencv": 10.299
+   },
+   "erode 3x3, full photo": {
+    "t6_numpy": 2.068,
+    "opencv": 0.735
+   },
+   "components + stats, full photo": {
+    "t6_numpy": 126.048,
+    "opencv": 10.554
+   }
+  }
+ }
+}
