@@ -190,7 +190,7 @@ python -m evaluate.T1.filters                # noise and blur
 python -m evaluate.T1.lighting               # uneven light
 python -m t6_scratch.compare                 # our own algorithms against OpenCV
 python -m evaluate.real_video                # needs the recordings in examples/Videos
-python -m evaluate.T3.read_snapshots.py <folder>            # your own photos
+python -m evaluate.T3.read_snapshots <folder>            # your own photos
 ```
 
 | Topic | Summary |
@@ -210,7 +210,7 @@ python -m evaluate.T3.read_snapshots.py <folder>            # your own photos
 * `t6_scratch/`: homography, RANSAC, warping, template matching and morphology with NumPy only.
 * `evaluate/`: the experiments. `results/`: their numbers. `tests/`: the unit tests.
 * `examples/`: example sheets, phone photos and Arabic sheets, with the true letters. `docs/`: the pictures of this page.
-* `evaluate/T3/read_snapshots.py` reads a folder of your own photos. `evalute/b1_simple.py` is a short version of the Arabic experiment.
+* `evaluate/T3/read_snapshots.py` reads a folder of your own photos. `evaluate/b1_simple.py` is a short version of the Arabic experiment.
 
 Names such as `T1`, `t6` and `b1` are the task numbers of the course. Pillow is needed to rebuild the letter pictures
 and for some experiments; in the solver it only adds Windows fonts to the small template bank that separates O, Q and D.
