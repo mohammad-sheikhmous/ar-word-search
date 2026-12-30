@@ -35,7 +35,7 @@ This was the final project of a university course in Computer Vision, made by a 
 
 ```powershell
 git clone https://github.com/mohammad-sheikhmous/ar-word-search.git
-cd vision_project
+cd ar-word-search
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1                 # Linux and macOS: source .venv/bin/activate
 python -m pip install -r requirements-studio.txt
